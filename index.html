@@ -230,6 +230,37 @@
   </div>
 </section>
 
+<!-- Wave Refinement Module comparison -->
+<section class="section" id="wrm-comparison-section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Effect of the Wave Refinement Module</h2>
+        <div class="content has-text-justified">
+          <p>
+            We compare wave-elevation reconstructions <strong>without and with the Wave Refinement Module (WRM)</strong>
+            on the same real-world video sequence. From left to right, the panels show the input RGB frames,
+            predictions without WRM, and predictions with WRM. The synchronized comparison illustrates how
+            the fixed Laplacian refinement helps reduce isolated, patch-like responses and preserve more
+            continuous crest-trough structures as the wave field evolves.
+          </p>
+        </div>
+        <div class="content has-text-centered">
+          <video id="wrm-comparison" autoplay controls muted loop playsinline preload="metadata" width="100%"
+                 poster="./static/images/wrm-comparison.jpg" aria-label="Synchronized RGB, without WRM, and with WRM wave-elevation comparison"
+                 aria-describedby="wrm-comparison-caption">
+            <source src="./static/videos/wrm-comparison.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="./static/videos/wrm-comparison.mp4">Download the WRM comparison video.</a>
+          </video>
+          <p class="is-size-6" id="wrm-comparison-caption">
+            <i>Left: Input RGB. Center: Without WRM. Right: With WRM. The same 303 frames are shown at the original 10 fps.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- WASS 数据集对比部分 -->
 <section class="section">
   <div class="container is-max-desktop">
